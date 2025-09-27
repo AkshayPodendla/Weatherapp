@@ -30,7 +30,6 @@
         android:layout_marginTop="8dp"
         android:drawableLeft="@drawable/loctaion"
         android:drawablePadding="15dp"
-
         android:fontFamily="@font/merriweathersans_medium"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="@+id/searchview"
@@ -381,26 +380,12 @@
         </androidx.constraintlayout.widget.ConstraintLayout>
     </FrameLayout>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:fontFamily="@font/merriweathersans_medium"
-        android:text="Design By\nLaxman Reddy"
-        android:textAlignment="center"
-        android:textColor="@color/white"
-        android:textSize="12sp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/frameLayout" />
-
     <Button
         android:id="@+id/location12"
         android:layout_width="148dp"
         android:layout_height="43dp"
         android:text="View Location"
+        android:backgroundTint="#FF8C42"
         android:textColorLink="@color/material_dynamic_neutral50"
         app:layout_constraintBottom_toTopOf="@+id/lottieAnimationView"
         app:layout_constraintEnd_toStartOf="@+id/cityname"
@@ -413,6 +398,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="128dp"
         android:text="More Details"
+        android:backgroundTint="#FF8C42"
         app:layout_constraintBottom_toBottomOf="@+id/date"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.45"

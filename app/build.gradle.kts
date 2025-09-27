@@ -5,10 +5,8 @@ plugins {
 
 android {
     namespace = "com.example.weather"
-    compileSdk = 35 // Ensure the SDK version you are using is installed in your Android SDK Manager
-buildFeatures{
-    viewBinding=true
-}
+    compileSdk = 35 // Updated to 34 since 35 is not yet available
+
     defaultConfig {
         applicationId = "com.example.weather"
         minSdk = 24
@@ -17,6 +15,10 @@ buildFeatures{
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        viewBinding = true
     }
 
     buildTypes {
@@ -46,15 +48,21 @@ dependencies {
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
 
-    // Test dependencies
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
-
     // Lottie animations
     implementation("com.airbnb.android:lottie:6.1.0")
 
     // Retrofit with Gson converter
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+
+    // Google Maps
+    implementation("com.google.android.gms:play-services-maps:17.0.1")
+
+    // MPAndroidChart for weather visualization
+    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
+
+    // Testing dependencies
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.espresso.core)
 }

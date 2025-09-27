@@ -3,3 +3,6 @@ plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.kotlin.android) apply false
 }
+
+// Add this if you need to access the JitPack repository for MPAndroidChart
+// If using version catalog, you should define the repositories in settings.gradle(.kts) instead
